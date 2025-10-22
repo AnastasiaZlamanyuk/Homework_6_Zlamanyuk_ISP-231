@@ -1,0 +1,31 @@
+fun main() {
+    //1
+    println("== 1 задание ==")
+    val weapon = Item("Лук стрелка", "Оружие", 1000)
+    val weapon1 = Item("Алмазная кольчуга", "Броня")
+    weapon.printInfo()
+    println()
+    weapon1.printInfo()
+    println()
+    //2
+    println("== 2 задание ==")
+    val dungeon = Location("Подземелье Василиска", "Высокий", 10)
+    dungeon.printInfo()
+    println("Опасная локация? - ${dungeon.isDangerous()}")
+    println()
+    val forest = Location(name = "Брокилон")
+    forest.printInfo()
+    println("Опасная локация? - ${forest.isDangerous()}")
+    println()
+    println("== 3 задание ==")
+    val hero = Hero("Зедьда", level = 15)
+    val spell1 = Spell("Огненная Стена", 5, 3)
+    val spell2 = Spell("Ледяной щит", 6, 6)
+    println(hero.canCast(spell1))
+    println(hero.canCast(spell2))
+    println()
+    println("== 4 задание ==")
+    val enemy = Enemy("Враг",40)
+    println("Мощность: ${enemy.calculatePower()}")
+}
+
